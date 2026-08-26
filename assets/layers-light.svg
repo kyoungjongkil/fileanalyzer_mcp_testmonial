@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-label="server.py와 harness.py가 도메인 모듈을 단방향으로 import하며, 역방향 import는 금지된다">
+  <title>server.py와 harness.py가 도메인 모듈을 단방향으로 import하며, 역방향 import는 금지된다</title>
+  <defs><marker id="l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6873"/></marker></defs>
+  <defs><marker id="x" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8412c"/></marker></defs>
+  <text x="212" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8996a1">하네스 계층 — 모델이 도구를 어떻게 쓰게 만들 것인가</text>
+  <rect x="212" y="44" width="648" height="56" fill="none" stroke="#0e6e78" stroke-width="2"/>
+  <text x="232" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#14191e" font-weight="700">server.py</text>
+  <text x="232" y="89" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12.5" fill="#5b6873">도구 규약 · 응답 계약 · 오류 매핑 · 읽기 전용 주석 · 경계 문구</text>
+  <rect x="212" y="122" width="648" height="56" fill="none" stroke="#0e6e78" stroke-width="2"/>
+  <text x="232" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#14191e" font-weight="700">harness.py</text>
+  <text x="232" y="167" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12.5" fill="#5b6873">WORKFLOW_STAGES · NextAction · ToolFailure · truncate · number_lines</text>
+  <text x="212" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8996a1">도메인 계층 — MCP를 전혀 모른다. 그래서 단독으로 테스트된다</text>
+  <rect x="212" y="232" width="648" height="66" fill="none" stroke="#ccd3d9" stroke-width="1.5"/>
+  <text x="232" y="258" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#14191e" font-weight="700">paths · extract · structure · index · images</text>
+  <text x="232" y="277" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12.5" fill="#5b6873">경로 안전 · 텍스트 추출 · 구조 계산 · 스캔과 검색 · 이미지 축소</text>
+  <line x1="560" y1="100" x2="560" y2="122" stroke="#5b6873" stroke-width="1.5" marker-end="url(#l)"/>
+  <line x1="560" y1="178" x2="560" y2="232" stroke="#5b6873" stroke-width="1.5" marker-end="url(#l)"/>
+  <text x="574" y="208" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8996a1">import</text>
+  <line x1="330" y1="232" x2="330" y2="180" stroke="#a8412c" stroke-width="1.5" marker-end="url(#x)" stroke-dasharray="4 4"/>
+  <line x1="320" y1="196" x2="340" y2="216" stroke="#a8412c" stroke-width="2"/>
+  <line x1="340" y1="196" x2="320" y2="216" stroke="#a8412c" stroke-width="2"/>
+  <text x="310" y="211" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a8412c" text-anchor="end">금지</text>
+  <line x1="190" y1="44" x2="190" y2="178" stroke="#ccd3d9" stroke-width="1"/>
+  <text x="174" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5b6873" text-anchor="end">하네스</text>
+  <text x="174" y="124" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8996a1" text-anchor="end" letter-spacing="1">HARNESS</text>
+  <line x1="190" y1="232" x2="190" y2="298" stroke="#ccd3d9" stroke-width="1"/>
+  <text x="174" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5b6873" text-anchor="end">도메인</text>
+  <text x="174" y="280" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8996a1" text-anchor="end" letter-spacing="1">DOMAIN</text>
+  <text x="40" y="322" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" fill="#5b6873">도메인이 하네스를 import하면 도메인만 따로 테스트할 수 없게 된다 — validate_package.py가 AST로 이 방향을 검사한다.</text>
+</svg>

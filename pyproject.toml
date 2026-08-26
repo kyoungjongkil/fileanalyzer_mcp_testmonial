@@ -1,0 +1,35 @@
+[project]
+name = "doc-mcp"
+version = "0.1.0"
+description = "지정한 폴더의 비정형 문서를 읽어 구조를 분석하고 요약 재료를 넘기는 MCP 서버"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  # 형제 프로젝트는 <2로 핀했지만 이 서버는 1.x/2.x 양쪽을 지원한다.
+  # (server.py의 FastMCP / MCPServer try-except 참고)
+  "mcp[cli]>=1.27",
+  "pypdf>=5.0.0",
+  "python-docx>=1.1.0",
+  "python-pptx>=1.0.0",
+  "openpyxl>=3.1.0",
+  "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0,<9",
+]
+
+[project.scripts]
+doc-mcp = "doc_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

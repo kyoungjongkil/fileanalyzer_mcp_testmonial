@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "file-analyzer": {
+      "command": ".venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "doc_mcp.server",
+        "--root",
+        "docs"
+      ],
+      "env": {
+        "PYTHONPATH": "src",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

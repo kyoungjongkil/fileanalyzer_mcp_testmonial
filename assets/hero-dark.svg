@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" role="img" aria-label="file-analyzer — 폴더의 비정형 문서를 읽어 구조를 세고 LLM에 재료를 넘기는 MCP 서버">
+  <title>file-analyzer — 폴더의 비정형 문서를 읽어 구조를 세고 LLM에 재료를 넘기는 MCP 서버</title>
+  <defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#97a4ae"/></marker></defs>
+  <text x="40" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="38" fill="#e3e9ed" font-weight="700" letter-spacing="-1">file-analyzer</text>
+  <text x="40" y="92" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14.5" fill="#97a4ae">폴더를 지정하면 그 안의 비정형 문서를 읽어 구조를 세고, 요약 재료를 넘긴다.</text>
+  <line x1="40" y1="118" x2="860" y2="118" stroke="#3c4750" stroke-width="1"/>
+  <text x="40" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#6d7c87" letter-spacing="1.1">지정한 폴더</text>
+  <rect x="40" y="158" width="236" height="62" fill="none" stroke="#3c4750" stroke-width="1.5"/>
+  <text x="58" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#e3e9ed">pdf · docx · pptx · xlsx</text>
+  <text x="58" y="206" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#e3e9ed">svg · png · md · csv · hwpx</text>
+  <line x1="286" y1="189" x2="322" y2="189" stroke="#97a4ae" stroke-width="1.5" marker-end="url(#h)"/>
+  <text x="332" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#6d7c87" letter-spacing="1.1">MCP 서버</text>
+  <rect x="332" y="158" width="212" height="62" fill="none" stroke="#4cbcc5" stroke-width="2"/>
+  <text x="350" y="184" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13.5" fill="#e3e9ed" font-weight="600">도구 9개 · 읽기 전용</text>
+  <text x="350" y="206" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" fill="#97a4ae">결정적 계산 — 세면 되는 것만</text>
+  <line x1="554" y1="189" x2="622" y2="189" stroke="#97a4ae" stroke-width="1.5" marker-end="url(#h)"/>
+  <text x="588" y="180" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#6d7c87" text-anchor="middle">status · stage</text>
+  <text x="588" y="206" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#6d7c87" text-anchor="middle">next_actions</text>
+  <text x="632" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#6d7c87" letter-spacing="1.1">LLM</text>
+  <rect x="632" y="158" width="228" height="62" fill="none" stroke="#3c4750" stroke-width="1.5"/>
+  <text x="650" y="184" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13.5" fill="#e3e9ed" font-weight="600">요약 · 판단 · 출처 표시</text>
+  <text x="650" y="206" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" fill="#97a4ae">확률적 판단 — 서버는 하지 않는다</text>
+  <line x1="40" y1="250" x2="860" y2="250" stroke="#3c4750" stroke-width="1"/>
+  <text x="40" y="274" font-family="system-ui,-apple-system,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12.5" fill="#97a4ae">하네스 엔지니어링 — 기능을 늘리는 일이 아니라, 모델이 응답만 보고 다음에 무엇을 해야 하는지 알 수 있게 만드는 일.</text>
+</svg>

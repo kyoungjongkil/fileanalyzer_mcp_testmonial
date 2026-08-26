@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+  <title>공정 흐름도</title>
+  <g id="배경"><rect width="600" height="200" fill="#ffffff"/></g>
+  <g id="공정단계">
+    <rect x="20" y="60" width="120" height="60" fill="#dbeafe"/>
+    <text x="80" y="95" text-anchor="middle">입고</text>
+    <rect x="180" y="60" width="120" height="60" fill="#dbeafe"/>
+    <text x="240" y="95" text-anchor="middle">가공</text>
+    <rect x="340" y="60" width="120" height="60" fill="#dbeafe"/>
+    <text x="400" y="95" text-anchor="middle">검사</text>
+    <line x1="140" y1="90" x2="180" y2="90" stroke="#333"/>
+    <line x1="300" y1="90" x2="340" y2="90" stroke="#333"/>
+  </g>
+</svg>
